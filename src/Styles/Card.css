@@ -1,0 +1,47 @@
+.Card_cont {
+  border: 2px solid blue;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Card_child {
+  /* border: 2px solid red; */
+  width: 100%;
+  max-width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  max-height: 70%;
+}
+
+.color_picker {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+  /* border: 2px solid orange; */
+  border-radius: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.color_box {
+  width: 45%;
+  /* border: 2px solid blue; */
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+  height: 100%;
+}
+
+.colors {
+  border: none;
+  margin: 0.5rem;
+  padding: 1rem;
+  /* background-color: ; */
+  border-radius: 50%;
+  cursor: pointer;
+}

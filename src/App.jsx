@@ -1,13 +1,10 @@
-import React, { useState } from "react";
 import "./App.css";
-import Sign_up from "./Components/Sign_up";
-import Login from "./Components/Login";
+import Card from "./Components/Card";
 
 const App = () => {
   return (
     <div className="App_cont">
-      {/* <Sign_up /> */}
-      <Login />
+      <Card />
     </div>
   );
 };
